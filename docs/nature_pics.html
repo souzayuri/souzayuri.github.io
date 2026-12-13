@@ -2786,6 +2786,26 @@
    transition: 0.4s ease-in-out;
    cursor: pointer;
 }
+
+/* Zoom da imagem aberta (clique esquerdo alterna zoom in / zoom out) */
+.lg-current .lg-image {
+  cursor: zoom-in;
+  transform-origin: 0 0 !important;
+  transition: transform 0.3s ease-out;
+  will-change: transform;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+.lg-current .lg-image.is-zoomed {
+  cursor: zoom-out;
+}
+.lg-current .lg-image.is-dragging {
+  cursor: grabbing;
+  transition: none;
+}
+.lg-current .lg-image.is-panning {
+  transition: none;
+}
 </style>
 </div>
 <div class="layout-chunk" data-layout="l-body">
@@ -2919,11 +2939,6 @@
 <div class="magnifier-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
 <div style="margin-top: 5px; font-size: 12px; max-width: 150px; line-height: 1.1; text-align: center;">Corujinha-do-mato<br style='margin: 0; line-height: 1;'>Tropical Screech-Owl<br style='margin: 0; line-height: 1;'>(Megascops choliba)</div>
 </a>
-<a href="gallery/nature/DSC_2585.png" class="thumb-container">
-<img src="gallery/nature/thumb-DSC_2585.png" style="width: 150px; height: auto; border: 2px solid #ddd; border-radius: 5px;"/>
-<div class="magnifier-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
-<div style="margin-top: 5px; font-size: 12px; max-width: 150px; line-height: 1.1; text-align: center;">DSC<br style='margin: 0; line-height: 1;'>2585<br style='margin: 0; line-height: 1;'>(DSC 2585)</div>
-</a>
 <a href="gallery/nature/Fim-fim_Purple-throated Euphonia_ (Euphonia chlorotica).JPG" class="thumb-container">
 <img src="gallery/nature/thumb-Fim-fim_Purple-throated%20Euphonia_%20(Euphonia%20chlorotica).JPG" style="width: 150px; height: auto; border: 2px solid #ddd; border-radius: 5px;"/>
 <div class="magnifier-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
@@ -2988,6 +3003,11 @@
 <img src="gallery/nature/thumb-Japacanim_Black-capped%20Donacobius_%20(Donacobius%20atricapilla).png" style="width: 150px; height: auto; border: 2px solid #ddd; border-radius: 5px;"/>
 <div class="magnifier-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
 <div style="margin-top: 5px; font-size: 12px; max-width: 150px; line-height: 1.1; text-align: center;">Japacanim<br style='margin: 0; line-height: 1;'>Black-capped Donacobius<br style='margin: 0; line-height: 1;'>(Donacobius atricapilla)</div>
+</a>
+<a href="gallery/nature/Jararaca-da-mata_Jararaca_  (𝐵𝑜𝑡ℎ𝑟𝑜𝑝𝑠 𝑗𝑎𝑟𝑎𝑟𝑎𝑐𝑎).png" class="thumb-container">
+<img src="gallery/nature/thumb-Jararaca-da-mata_Jararaca_%20%20(%F0%9D%90%B5%F0%9D%91%9C%F0%9D%91%A1%E2%84%8E%F0%9D%91%9F%F0%9D%91%9C%F0%9D%91%9D%F0%9D%91%A0%20%F0%9D%91%97%F0%9D%91%8E%F0%9D%91%9F%F0%9D%91%8E%F0%9D%91%9F%F0%9D%91%8E%F0%9D%91%90%F0%9D%91%8E).png" style="width: 150px; height: auto; border: 2px solid #ddd; border-radius: 5px;"/>
+<div class="magnifier-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
+<div style="margin-top: 5px; font-size: 12px; max-width: 150px; line-height: 1.1; text-align: center;">Jararaca-da-mata<br style='margin: 0; line-height: 1;'>Jararaca<br style='margin: 0; line-height: 1;'> <br style='margin: 0; line-height: 1;'>(𝐵𝑜𝑡ℎ𝑟𝑜𝑝𝑠 𝑗𝑎𝑟𝑎𝑟𝑎𝑐𝑎)</div>
 </a>
 <a href="gallery/nature/Lavadeira-mascarada_Masked water tyrant_ (Fluvicola nengeta).png" class="thumb-container">
 <img src="gallery/nature/thumb-Lavadeira-mascarada_Masked%20water%20tyrant_%20(Fluvicola%20nengeta).png" style="width: 150px; height: auto; border: 2px solid #ddd; border-radius: 5px;"/>
@@ -3112,7 +3132,123 @@
 </div>
 </div>
 <script type="text/javascript">
-    lightGallery(document.getElementById('lightgallery'));
+    lightGallery(document.getElementById('lightgallery'), {
+      selector: 'a[href]'
+    });
+</script>
+<script type="text/javascript">
+(function () {
+  var ZOOM = 2.5;   // nivel de zoom ao clicar
+
+  var img = null, base = null;
+  var s = 1, tx = 0, ty = 0;
+  var drag = null, down = null, skipClick = false, panTimer = null;
+
+  function lgImage(t) {
+    return t && t.classList && t.classList.contains('lg-image') && t.closest('.lg-current') ? t : null;
+  }
+
+  function clamp() {
+    tx = Math.min(0, Math.max(base.width  * (1 - s), tx));
+    ty = Math.min(0, Math.max(base.height * (1 - s), ty));
+  }
+
+  function render() {
+    img.style.setProperty('transform-origin', '0 0', 'important');
+    img.style.setProperty('transform',
+      'translate(' + tx + 'px,' + ty + 'px) scale(' + s + ')', 'important');
+    img.classList.toggle('is-zoomed', s > 1);
+  }
+
+  function reset() {
+    if (img) {
+      img.style.removeProperty('transform');
+      img.style.removeProperty('transform-origin');
+      img.classList.remove('is-zoomed', 'is-dragging', 'is-panning');
+    }
+    img = null; base = null; drag = null;
+    s = 1; tx = 0; ty = 0;
+  }
+
+  function zoomIn(e, el) {
+    img = el;
+    // mede o tamanho original (sem nenhum transform)
+    el.style.setProperty('transform', 'none', 'important');
+    base = el.getBoundingClientRect();
+    var cx = e.clientX - base.left;
+    var cy = e.clientY - base.top;
+    s = ZOOM;
+    tx = cx - ZOOM * cx;                 // mantem o ponto clicado sob o cursor
+    ty = cy - ZOOM * cy;
+    clamp();
+    render();
+  }
+
+  document.addEventListener('mousedown', function (e) {
+    var el = lgImage(e.target);
+    if (!el || e.button !== 0) return;
+    skipClick = false;
+    down = { x: e.clientX, y: e.clientY };
+    if (img === el && s > 1) {
+      e.stopPropagation();
+      e.preventDefault();
+      drag = { x: e.clientX, y: e.clientY, tx: tx, ty: ty, moved: false };
+    }
+  }, true);
+
+  document.addEventListener('mousemove', function (e) {
+    if (!drag) return;
+    var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (!drag.moved && Math.abs(dx) + Math.abs(dy) < 5) return;
+    drag.moved = true;
+    img.classList.add('is-dragging');
+    tx = drag.tx + dx;
+    ty = drag.ty + dy;
+    clamp();
+    render();
+  });
+
+  document.addEventListener('mouseup', function (e) {
+    if (!drag) return;
+    var moved = drag.moved;
+    if (img) img.classList.remove('is-dragging');
+    drag = null;
+    skipClick = true;
+    if (!moved && e.button === 0) reset();   // clique simples: zoom out
+  });
+
+  document.addEventListener('click', function (e) {
+    var el = lgImage(e.target);
+    if (!el) return;
+    if (skipClick) { skipClick = false; return; }
+    if (down && Math.abs(e.clientX - down.x) + Math.abs(e.clientY - down.y) > 5) return;
+    if (!img || s === 1) zoomIn(e, el);  // clique simples: zoom in e fixa
+  }, true);
+
+  // roda do mouse move a foto ampliada (shift = horizontal)
+  document.addEventListener('wheel', function (e) {
+    if (!img || s <= 1) return;
+    e.preventDefault();
+    var dx = e.shiftKey ? e.deltaY : e.deltaX;
+    var dy = e.shiftKey ? 0 : e.deltaY;
+    tx -= dx;
+    ty -= dy;
+    clamp();
+    img.classList.add('is-panning');
+    render();
+    clearTimeout(panTimer);
+    panTimer = setTimeout(function () { if (img) img.classList.remove('is-panning'); }, 150);
+  }, { passive: false });
+
+  var gallery = document.getElementById('lightgallery');
+  ['onBeforeSlide', 'onCloseAfter'].forEach(function (name) {
+    gallery.addEventListener(name, reset);
+  });
+  window.addEventListener('resize', reset);
+  document.addEventListener('keydown', function (e) {
+    if (['ArrowLeft', 'ArrowRight', 'Escape'].indexOf(e.key) !== -1) reset();
+  });
+})();
 </script>
 <!--radix_placeholder_article_footer-->
 <!--/radix_placeholder_article_footer-->
